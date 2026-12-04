@@ -27,7 +27,7 @@
 // Spanish is plain ASCII on the screen (the built-in fonts have no accents).
 static inline bool es() { return wifiLangEs(); }
 
-#define FW_VERSION "2.0.7"
+#define FW_VERSION "2.0.8"
 #ifdef BOARD_CYD28
 #include "esp_partition.h"
 #endif
